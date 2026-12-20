@@ -1,4 +1,4 @@
-# Local email subject generator
+# Local AI email subject generator with Ollama
 
 Llama drafts multiple subject lines from a campaign brief through Ollama's OpenAI-compatible endpoint.
 
